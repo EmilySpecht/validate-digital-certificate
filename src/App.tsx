@@ -89,7 +89,7 @@ const CAList = ({ CAData, uploadTrustedCertUpload }: CAListProps) => {
       </div>
       <input
         type="file"
-        accept=".pem,.crt,.cer"
+        // accept=".pem,.crt,.cer"
         multiple
         className="validCAsInput"
         onChange={uploadTrustedCertUpload}

@@ -2,8 +2,7 @@ import axios from "axios";
 import { FileWithId, ValidateCertificateResponse } from "../certificate.model";
 
 export const useValidateCertificate = () => {
-  axios.defaults.baseURL =
-    "http://ec2-18-230-196-245.sa-east-1.compute.amazonaws.com:3001";
+  axios.defaults.baseURL = "http://localhost:3001";
   axios.defaults.timeout = 15000;
 
   const validateCertificate = async (

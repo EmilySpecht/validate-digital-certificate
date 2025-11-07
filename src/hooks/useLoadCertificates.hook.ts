@@ -37,7 +37,7 @@ export const useLoadCertificates = () => {
     try {
       if (file) {
         const response = await uploadCertificate(file);
-        setCertificate([...certificate, { id: response.fileName, file }]);
+        setCertificate([...certificate, { id: "", file }]);
       }
     } catch (e) {
       alert(`Algo deu errado, ${e}`);
@@ -66,7 +66,7 @@ export const useLoadCertificates = () => {
           setCA((prev) => [
             ...prev,
             {
-              id: response.fileName,
+              id: "",
               file: files[index],
               // pem: reader.result as string,
             },
